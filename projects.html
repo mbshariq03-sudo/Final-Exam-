@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Maarij Bin Shariq</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="main-header">
+        <h1>Projects</h1>
+        <p>Illustration, Painting &amp; Graphic Design</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main class="container-box">
+        <h2>My Work</h2>
+        <p>Click the buttons below to filter by category, or hover over a card to zoom in.</p>
+
+        <div class="mb-3">
+            <button type="button" class="btn btn-dark btn-sm" onclick="filterProjects('all')">All Work</button>
+            <button type="button" class="btn btn-outline-dark btn-sm" onclick="filterProjects('illustration')">Illustration &amp; Art</button>
+            <button type="button" class="btn btn-outline-dark btn-sm" onclick="filterProjects('graphic')">Graphic Design</button>
+        </div>
+
+        <div class="flex-gallery">
+            <div class="card-item illustration">
+                <img src="c:\Users\mbsha\Downloads\19ecf9e9d8225-screenshotUrl.jpg" alt="Spider-Man digital illustration" class="portfolio-img">
+                <h3 class="mt-2">Spider-Man Lighting Study</h3>
+                <p><strong>Medium:</strong> Digital Illustration &amp; Photo Composite</p>
+                <p>A dark, high-contrast character piece focusing on red rim lighting, webbing texture, and perspective.</p>
+            </div>
+
+            <div class="card-item illustration">
+                <img src="c:\Users\mbsha\Downloads\aa505f08-5e79-41b3-96ce-6ce24010ebc0.jpeg" alt="Abstract watercolor and ink painting" class="portfolio-img">
+                <h3 class="mt-2">Abstract Color Flow</h3>
+                <p><strong>Medium:</strong> Watercolor &amp; Ink on Paper</p>
+                <p>A traditional painting experiment blending warm reds and yellows against cool green and blue washes.</p>
+            </div>
+
+            <div class="card-item graphic">
+                <img src="c:\Users\mbsha\Downloads\28b68248-2896-450d-ab9b-77e01829d558.jpeg" alt="Graphic design posters and menu layouts" class="portfolio-img">
+                <h3 class="mt-2">Client &amp; Print Designs</h3>
+                <p><strong>Medium:</strong> Illustrator, Photoshop &amp; Canva</p>
+                <p>Promotional graphics and layouts created for EFU General Travelcare, MZW Logistics, an academic course poster, and a restaurant menu.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Maarij Bin Shariq | Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

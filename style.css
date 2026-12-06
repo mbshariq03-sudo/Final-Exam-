@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #222222;
+    line-height: 1.6;
+    padding-bottom: 70px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #1e293b;
+    padding: 15px;
+    gap: 25px;
+}
+
+nav a:link, nav a:visited {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+nav a:active {
+    background-color: #1d4ed8;
+}
+
+#main-header {
+    background-color: #0f172a;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+#contact-box {
+    position: relative;
+    max-width: 600px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.container-box {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.flex-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.card-item {
+    flex: 1 1 30%;
+    background-color: #000000;
+    border: 1px solid #cbd5e1;
+    padding: 15px;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+}
+
+.card-item:hover {
+    transform: scale(1.03);
+}
+
+.portfolio-img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    filter: contrast(105%);
+}
+
+.portfolio-img:hover {
+    filter: brightness(90%);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #94a3b8;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #1e293b;
+    color: #ffffff;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0f172a;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .flex-gallery {
+        flex-direction: column;
+    }
+
+    .card-item {
+        flex: 1 1 100%;
+    }
+}
